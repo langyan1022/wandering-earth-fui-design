@@ -1,10 +1,10 @@
 # Wandering Earth FUI Design (Agent Skill & CSS Design System)
 
-[简体中文说明 (README.zh-CN.md)](./README.zh-CN.md) · [Changelog](./CHANGELOG.md) · [License (MIT)](./LICENSE)
+[简体中文说明 (README.zh-CN.md)](./README.zh-CN.md) · [Changelog](./CHANGELOG.md) · [License (MITNC-1.0)](./LICENSE)
 
 > **⚠️ Unofficial Fan Tribute / 非官方声明**  
-> This is an **unofficial fan-made tribute** created by a fan of *The Wandering Earth* ("小破球") film series — **not** an official design system and not affiliated with the film's producers or rights holders. Code, tokens, stylesheets, and scripts are openly released under the permissive **MIT License**. **If there is any copyright concern or dispute, please notify us via GitHub Issue and we will remove the affected content immediately.**  
-> 本项目为**非官网/非官方设计**，纯粹是**小破球迷致敬《流浪地球》**的开源作品，采用宽松的 MIT 协议尽量完全开放。**如有任何版权纠纷，请通过 Issue 通知下架，将第一时间配合处理。**
+> This unofficial fan tribute to *The Wandering Earth* has no affiliation with the film’s producers or rights holders. The project’s original work uses **MITNC-1.0**. For copyright concerns, please open a GitHub issue. We will promptly remove or correct affected content.<br>
+> 本项目是《流浪地球》影迷的非官方致敬作品，原创内容采用 **MITNC-1.0**。如有版权异议，请通过 GitHub Issue 联系，我们将第一时间配合修改或下架。
 
 ---
 
@@ -106,7 +106,10 @@ node scripts/fui_verify.mjs assets/tactical.html --langs zh-CN,en --beats nomina
 
 ## License & Credits
 
-- **License**: [MIT License](./LICENSE) — maximally open for personal, educational, and commercial software projects.
+The original design specifications, tokens, stylesheets, and tools use the [MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE). This source-available license allows commercial use, modification, and redistribution subject to its terms. Section 2 excludes Anthropic, its affiliates, and the other parties it defines. Independent users may choose their own tools for their own non-Anthropic purposes under Section 2(c).
+
+Keep the copyright notice, permission notice, and Section 2 with all copies or substantial portions. Section 2 also applies to redistributions, sublicenses, and derivative works. See the [third-party notices](./THIRD_PARTY_NOTICES.md) for separate terms and credits.
+
 - **Visual Study Inspiration**: Richard Chan's *The Wandering Earth FUI design* (Behance, 2020).
 - **ENCOM Globe**: Robert Scanlon (MIT License, see `assets/encom-globe/LICENSE.txt`).
 - **Tribute Notice**: Unofficial fan tribute to *The Wandering Earth* ("小破球"). Please replace in-universe fan marks in `assets/logos/` with your own brand assets for commercial products, and contact us immediately via GitHub Issue for any copyright takedown request.

@@ -1,6 +1,7 @@
 ---
 name: wandering-earth-fui-design
 description: Use when building or restyling a UI that should feel like film-grade FUI (fictional / futuristic user interface) — a sci-fi, aerospace, or industrial control surface — such as mission-control dashboards, telemetry and monitoring panels, command centers, data walls, HUD-style developer tools, or showcase web apps, or when the user asks for a futuristic, tactical, cockpit, control-room, or Wandering Earth-style interface (科幻界面, FUI, 控制台, 驾驶舱, 数据大屏, 流浪地球风格). Also use for the film's other device forms — a wall display, an in-vehicle display, a wearable or wrist screen, a see-through HUD over live video. Provides dark tactical design tokens, a ready-made stylesheet and starter page, a full component catalogue, device profiles, layout, storyboard and motion rules, English and Chinese language support, and scripted verification that keep such interfaces legible and usable instead of decorative.
+license: MITNC-1.0
 ---
 
 # Wandering Earth FUI Design

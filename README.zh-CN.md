@@ -1,10 +1,10 @@
 # 流浪地球风格 FUI 设计系统与 Agent 技能（Wandering Earth FUI Design）
 
-[English README](./README.md) · [更新日志 (CHANGELOG)](./CHANGELOG.md) · [开源协议 (MIT)](./LICENSE)
+[English README](./README.md) · [更新日志 (CHANGELOG)](./CHANGELOG.md) · [许可证 (MITNC-1.0)](./LICENSE)
 
 > **⚠️ 重要声明（非官方设计 · 球迷致敬）**  
-> 本项目为**非官网 / 非官方设计**，纯粹是**小破球迷致敬《流浪地球》系列电影**的开源设计规范与 AI Agent 技能整理作品，与电影出品方、制作方及版权方无任何官方关联。  
-> 仓库中的设计规范、CSS 样式、脚本与工具链全部采用尽量完全开放的 **MIT 开源协议**。仓库内用于演示与学习的致敬性矢量标识（`assets/logos/`）仅作个人学习与致敬参考，**如有任何版权纠纷，请通过 GitHub Issue 通知下架，作者将在收到后第一时间配合删除或调整**。
+> 本项目由《流浪地球》系列电影的影迷制作，与电影出品方、制作方及版权方无官方关联。项目原创内容采用 **MITNC-1.0**。<br>
+> `assets/logos/` 中的标识仅供个人非商业学习与致敬展示。如有版权异议，请通过 GitHub Issue 联系，我们将第一时间配合修改或下架。
 
 ---
 
@@ -104,9 +104,12 @@ node scripts/fui_verify.mjs assets/tactical.html --langs zh-CN,en --beats nomina
 
 ---
 
-## 开源协议与鸣谢
+## 项目许可与鸣谢
 
-- **开源协议**：采用 [MIT License](./LICENSE)，尽量保持最大程度开放，欢迎自由学习、修改、二次开发与分发。
+本项目的原创设计规范、设计变量、样式表和工具采用 [MIT + NO CLAUDE 许可证（MITNC-1.0）](./LICENSE)。使用者可按许可条款修改、分发这些内容或将其用于商业项目。第 2 条将 Anthropic、其关联方及条文列明的其他对象排除在授权范围之外。按第 2(c) 条，独立使用者为自身与 Anthropic 无关的目的使用本项目时，可自行选择工具。
+
+复制全部或实质性部分时，须保留版权声明、许可声明和第 2 条。再分发、再许可及衍生作品也须遵守第 2 条。第三方材料的适用条款和出处见[第三方声明](./THIRD_PARTY_NOTICES.md)。
+
 - **视觉研究致敬**：参考了 Richard Chan 于 2020 年在 Behance 发布的《The Wandering Earth FUI design》非商业研究作品。
 - **第三方组件**：`assets/encom-globe/` 来自 Robert Scanlon 的 ENCOM Globe（MIT License）。
 - **再次声明**：本项目为小破球迷个人非官方致敬作品，商业项目请将 `assets/logos/` 替换为你自己的品牌标识；**如有任何版权异议，请随时通过 GitHub Issue 告知，本人将第一时间配合下架处理。**
